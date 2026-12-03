@@ -1,0 +1,7 @@
+brute force (N=6, degrees 3 with two agents/side of degree 2 or 4, r=0.2): A instances 168: greedy stable, = unique stable matching, = DA(MP) = DA(WP).  B instances 266: MP and WP DA stable, MP men-optimal/women-pessimal, WP reverse, same matched set in all stable matchings; 41 instances had >1 stable matching.
+N=2000 (mixed degrees, r_m=0.3, r_w=0.4): no blocking live pair for A-greedy, B-MP, B-WP; records consistent.
+k=1 at fixed r: simulated p, G (mean +- s.e.) vs formula
+  A r=0.3: p=0.699956+-0.000158 (formula 0.700000); G=0.454995+-0.000111 (formula 0.455000)
+  A r=0.7: p=0.299908+-0.000137 (formula 0.300000); G=0.254910+-0.000119 (formula 0.255000)
+  B r=0.3: p=0.490197+-0.000206 (formula 0.490000); G=0.318639+-0.000133 (formula 0.318500)
+  B r=0.7: p=0.089978+-0.000116 (formula 0.090000); G=0.076487+-0.000100 (formula 0.076500)

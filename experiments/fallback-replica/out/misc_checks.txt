@@ -1,0 +1,83 @@
+(a) women-proposing minus men-proposing, version B, at equilibrium r
+ d=0.5 c=0.0 k= 1: dp=0.0e+00 dG_men=+0.00e+00(0.0e+00) dG_women=+0.00e+00(0.0e+00) frac men w/ different partner=0.00e+00 Gm-Gw(MP)=+3.2e-05(2.1e-04)
+ d=0.5 c=0.0 k= 2: dp=0.0e+00 dG_men=+0.00e+00(0.0e+00) dG_women=+0.00e+00(0.0e+00) frac men w/ different partner=0.00e+00 Gm-Gw(MP)=-3.0e-04(1.1e-04)
+ d=0.5 c=0.0 k= 4: dp=0.0e+00 dG_men=+0.00e+00(0.0e+00) dG_women=+0.00e+00(0.0e+00) frac men w/ different partner=0.00e+00 Gm-Gw(MP)=+3.6e-04(1.9e-04)
+ d=0.5 c=0.0 k= 8: dp=0.0e+00 dG_men=-4.36e-07(2.7e-07) dG_women=+7.62e-07(4.7e-07) frac men w/ different partner=2.00e-06 Gm-Gw(MP)=+2.7e-05(1.9e-04)
+ d=0.5 c=0.0 k=12: dp=0.0e+00 dG_men=-9.09e-07(3.4e-07) dG_women=+1.17e-06(3.4e-07) frac men w/ different partner=5.50e-06 Gm-Gw(MP)=+2.1e-04(2.0e-04)
+ d=0.5 c=0.0 k=16: dp=0.0e+00 dG_men=-8.49e-07(4.9e-07) dG_women=+6.47e-07(3.1e-07) frac men w/ different partner=5.00e-06 Gm-Gw(MP)=+1.3e-04(1.2e-04)
+ d=0.5 c=0.01 k= 1: dp=0.0e+00 dG_men=+0.00e+00(0.0e+00) dG_women=+0.00e+00(0.0e+00) frac men w/ different partner=0.00e+00 Gm-Gw(MP)=+7.0e-05(2.4e-04)
+ d=0.5 c=0.01 k= 2: dp=0.0e+00 dG_men=-4.51e-07(3.4e-07) dG_women=+1.63e-07(1.1e-07) frac men w/ different partner=1.00e-06 Gm-Gw(MP)=-3.9e-04(2.8e-04)
+ d=0.5 c=0.01 k= 4: dp=0.0e+00 dG_men=-3.24e-07(2.6e-07) dG_women=+4.83e-07(2.5e-07) frac men w/ different partner=1.50e-06 Gm-Gw(MP)=-2.7e-04(1.6e-04)
+ d=0.5 c=0.01 k= 8: dp=0.0e+00 dG_men=-1.64e-06(8.4e-07) dG_women=+1.89e-06(1.1e-06) frac men w/ different partner=8.00e-06 Gm-Gw(MP)=-6.7e-05(2.7e-04)
+ d=0.5 c=0.01 k=12: dp=0.0e+00 dG_men=-2.44e-06(9.6e-07) dG_women=+1.99e-06(9.9e-07) frac men w/ different partner=1.15e-05 Gm-Gw(MP)=-1.3e-04(2.6e-04)
+ d=0.5 c=0.01 k=16: dp=0.0e+00 dG_men=-2.38e-06(1.1e-06) dG_women=+2.15e-06(1.1e-06) frac men w/ different partner=1.45e-05 Gm-Gw(MP)=+3.2e-04(1.3e-04)
+ d=0.9 c=0.0 k= 1: dp=0.0e+00 dG_men=+0.00e+00(0.0e+00) dG_women=+0.00e+00(0.0e+00) frac men w/ different partner=0.00e+00 Gm-Gw(MP)=-3.1e-06(8.9e-05)
+ d=0.9 c=0.0 k= 2: dp=0.0e+00 dG_men=+0.00e+00(0.0e+00) dG_women=+0.00e+00(0.0e+00) frac men w/ different partner=0.00e+00 Gm-Gw(MP)=+6.8e-05(9.9e-05)
+ d=0.9 c=0.0 k= 4: dp=0.0e+00 dG_men=+0.00e+00(0.0e+00) dG_women=+0.00e+00(0.0e+00) frac men w/ different partner=0.00e+00 Gm-Gw(MP)=-4.3e-05(6.9e-05)
+ d=0.9 c=0.0 k= 8: dp=0.0e+00 dG_men=+0.00e+00(0.0e+00) dG_women=+0.00e+00(0.0e+00) frac men w/ different partner=0.00e+00 Gm-Gw(MP)=+3.3e-05(6.0e-05)
+ d=0.9 c=0.0 k=12: dp=0.0e+00 dG_men=+0.00e+00(0.0e+00) dG_women=+0.00e+00(0.0e+00) frac men w/ different partner=0.00e+00 Gm-Gw(MP)=-1.2e-05(6.0e-05)
+ d=0.9 c=0.0 k=16: dp=0.0e+00 dG_men=-7.33e-08(7.3e-08) dG_women=+1.50e-08(1.5e-08) frac men w/ different partner=1.00e-06 Gm-Gw(MP)=-4.7e-06(4.3e-05)
+ d=0.9 c=0.01 k= 1: dp=0.0e+00 dG_men=+0.00e+00(0.0e+00) dG_women=+0.00e+00(0.0e+00) frac men w/ different partner=0.00e+00 Gm-Gw(MP)=+1.7e-04(7.4e-05)
+ d=0.9 c=0.01 k= 2: dp=0.0e+00 dG_men=+0.00e+00(0.0e+00) dG_women=+0.00e+00(0.0e+00) frac men w/ different partner=0.00e+00 Gm-Gw(MP)=+2.4e-05(1.0e-04)
+ d=0.9 c=0.01 k= 4: dp=0.0e+00 dG_men=-1.45e-07(1.3e-07) dG_women=+1.40e-07(1.4e-07) frac men w/ different partner=1.00e-06 Gm-Gw(MP)=-1.3e-05(8.6e-05)
+ d=0.9 c=0.01 k= 8: dp=0.0e+00 dG_men=+0.00e+00(0.0e+00) dG_women=+0.00e+00(0.0e+00) frac men w/ different partner=0.00e+00 Gm-Gw(MP)=+4.0e-05(7.6e-05)
+ d=0.9 c=0.01 k=12: dp=0.0e+00 dG_men=-5.07e-08(5.1e-08) dG_women=+1.74e-08(1.7e-08) frac men w/ different partner=5.00e-07 Gm-Gw(MP)=-1.3e-05(9.8e-05)
+ d=0.9 c=0.01 k=16: dp=0.0e+00 dG_men=-1.54e-07(1.2e-07) dG_women=+2.71e-07(1.9e-07) frac men w/ different partner=2.00e-06 Gm-Gw(MP)=+4.5e-05(1.2e-04)
+ d=0.9 c=0.05 k= 1: dp=0.0e+00 dG_men=+0.00e+00(0.0e+00) dG_women=+0.00e+00(0.0e+00) frac men w/ different partner=0.00e+00 Gm-Gw(MP)=-5.5e-05(1.2e-04)
+ d=0.9 c=0.05 k= 2: dp=0.0e+00 dG_men=+0.00e+00(0.0e+00) dG_women=+0.00e+00(0.0e+00) frac men w/ different partner=0.00e+00 Gm-Gw(MP)=-4.1e-05(1.2e-04)
+ d=0.9 c=0.05 k= 4: dp=0.0e+00 dG_men=-6.33e-07(3.0e-07) dG_women=+2.97e-07(1.6e-07) frac men w/ different partner=2.00e-06 Gm-Gw(MP)=-1.6e-04(9.1e-05)
+ d=0.9 c=0.05 k= 8: dp=0.0e+00 dG_men=-6.00e-07(3.8e-07) dG_women=+5.77e-07(4.0e-07) frac men w/ different partner=2.00e-06 Gm-Gw(MP)=+5.1e-05(2.4e-04)
+ d=0.9 c=0.05 k=12: dp=0.0e+00 dG_men=-3.22e-06(1.2e-06) dG_women=+3.19e-06(1.1e-06) frac men w/ different partner=1.30e-05 Gm-Gw(MP)=+8.4e-05(3.0e-04)
+ d=0.9 c=0.05 k=16: dp=0.0e+00 dG_men=-7.96e-06(2.5e-06) dG_women=+8.39e-06(2.0e-06) frac men w/ different partner=4.10e-05 Gm-Gw(MP)=+3.1e-04(2.6e-04)
+ d=0.99 c=0.0 k= 1: dp=0.0e+00 dG_men=+0.00e+00(0.0e+00) dG_women=+0.00e+00(0.0e+00) frac men w/ different partner=0.00e+00 Gm-Gw(MP)=+5.8e-06(1.5e-05)
+ d=0.99 c=0.0 k= 2: dp=0.0e+00 dG_men=+0.00e+00(0.0e+00) dG_women=+0.00e+00(0.0e+00) frac men w/ different partner=0.00e+00 Gm-Gw(MP)=-2.6e-05(1.3e-05)
+ d=0.99 c=0.0 k= 4: dp=0.0e+00 dG_men=+0.00e+00(0.0e+00) dG_women=+0.00e+00(0.0e+00) frac men w/ different partner=0.00e+00 Gm-Gw(MP)=+6.7e-06(1.3e-05)
+ d=0.99 c=0.0 k= 8: dp=0.0e+00 dG_men=+0.00e+00(0.0e+00) dG_women=+0.00e+00(0.0e+00) frac men w/ different partner=0.00e+00 Gm-Gw(MP)=+1.3e-05(1.3e-05)
+ d=0.99 c=0.0 k=12: dp=0.0e+00 dG_men=+0.00e+00(0.0e+00) dG_women=+0.00e+00(0.0e+00) frac men w/ different partner=0.00e+00 Gm-Gw(MP)=-1.7e-05(2.0e-05)
+ d=0.99 c=0.0 k=16: dp=0.0e+00 dG_men=-2.55e-09(2.5e-09) dG_women=+3.15e-08(3.1e-08) frac men w/ different partner=5.00e-07 Gm-Gw(MP)=+5.1e-06(1.1e-05)
+ d=0.99 c=0.001 k= 1: dp=0.0e+00 dG_men=+0.00e+00(0.0e+00) dG_women=+0.00e+00(0.0e+00) frac men w/ different partner=0.00e+00 Gm-Gw(MP)=+6.1e-05(1.6e-05)
+ d=0.99 c=0.001 k= 2: dp=0.0e+00 dG_men=+0.00e+00(0.0e+00) dG_women=+0.00e+00(0.0e+00) frac men w/ different partner=0.00e+00 Gm-Gw(MP)=+6.3e-06(1.9e-05)
+ d=0.99 c=0.001 k= 4: dp=0.0e+00 dG_men=+0.00e+00(0.0e+00) dG_women=+0.00e+00(0.0e+00) frac men w/ different partner=0.00e+00 Gm-Gw(MP)=-2.1e-05(1.9e-05)
+ d=0.99 c=0.001 k= 8: dp=0.0e+00 dG_men=+0.00e+00(0.0e+00) dG_women=+0.00e+00(0.0e+00) frac men w/ different partner=0.00e+00 Gm-Gw(MP)=-2.6e-05(2.2e-05)
+ d=0.99 c=0.001 k=12: dp=0.0e+00 dG_men=+0.00e+00(0.0e+00) dG_women=+0.00e+00(0.0e+00) frac men w/ different partner=0.00e+00 Gm-Gw(MP)=-7.7e-06(3.0e-05)
+ d=0.99 c=0.001 k=16: dp=0.0e+00 dG_men=+0.00e+00(0.0e+00) dG_women=+0.00e+00(0.0e+00) frac men w/ different partner=0.00e+00 Gm-Gw(MP)=-3.3e-05(2.5e-05)
+(c) k=1: simulated equilibrium vs closed form
+ A d=0.5 c=0.0: r 0.26788 vs 0.26795 | V 0.53576(0.00012) vs 0.53590 z=-1.1 | p 0.73180(0.00011) vs 0.73205 z=-2.4
+ A d=0.5 c=0.01: r 0.26211 vs 0.26219 | V 0.52423(0.00009) vs 0.52437 z=-1.6 | p 0.73758(0.00010) vs 0.73781 z=-2.2
+ A d=0.9 c=0.0: r 0.62658 vs 0.62679 | V 0.69620(0.00009) vs 0.69643 z=-2.5 | p 0.37299(0.00013) vs 0.37321 z=-1.7
+ A d=0.9 c=0.01: r 0.60646 vs 0.60656 | V 0.67385(0.00012) vs 0.67396 z=-0.9 | p 0.39342(0.00008) vs 0.39344 z=-0.1
+ A d=0.9 c=0.05: r 0.53267 vs 0.53269 | V 0.59185(0.00012) vs 0.59188 z=-0.2 | p 0.46714(0.00018) vs 0.46731 z=-0.9
+ A d=0.99 c=0.0: r 0.86769 vs 0.86761 | V 0.87645(0.00009) vs 0.87637 z=+0.9 | p 0.13240(0.00007) vs 0.13239 z=+0.2
+ A d=0.99 c=0.001: r 0.86088 vs 0.86076 | V 0.86957(0.00012) vs 0.86945 z=+1.1 | p 0.13932(0.00010) vs 0.13924 z=+0.7
+ B d=0.5 c=0.0: r 0.22909 vs 0.22908 | V 0.45819(0.00010) vs 0.45817 z=+0.2 | p 0.59425(0.00017) vs 0.59431 z=-0.3
+ B d=0.5 c=0.01: r 0.22378 vs 0.22381 | V 0.44757(0.00012) vs 0.44763 z=-0.5 | p 0.60243(0.00012) vs 0.60247 z=-0.3
+ B d=0.9 c=0.0: r 0.51454 vs 0.51461 | V 0.57171(0.00009) vs 0.57179 z=-0.9 | p 0.23559(0.00009) vs 0.23560 z=-0.1
+ B d=0.9 c=0.01: r 0.49373 vs 0.49377 | V 0.54859(0.00010) vs 0.54864 z=-0.5 | p 0.25616(0.00009) vs 0.25626 z=-1.2
+ B d=0.9 c=0.05: r 0.42141 vs 0.42145 | V 0.46823(0.00015) vs 0.46827 z=-0.3 | p 0.33471(0.00012) vs 0.33472 z=-0.1
+ B d=0.99 c=0.0: r 0.75213 vs 0.75230 | V 0.75973(0.00012) vs 0.75990 z=-1.4 | p 0.06132(0.00004) vs 0.06136 z=-0.8
+ B d=0.99 c=0.001: r 0.74296 vs 0.74284 | V 0.75046(0.00018) vs 0.75034 z=+0.7 | p 0.06618(0.00006) vs 0.06613 z=+0.8
+(e) fixed point from different starts (N=100000, 4 reps, common random numbers)
+ A d=0.9 c=0.01 k=1: r_end from starts 0/0.45/0.98 = 0.606558, 0.606558, 0.606558  (its [5, 4, 6])
+ A d=0.9 c=0.01 k=4: r_end from starts 0/0.45/0.98 = 0.692598, 0.692598, 0.692598  (its [5, 4, 6])
+ A d=0.9 c=0.01 k=12: r_end from starts 0/0.45/0.98 = 0.679737, 0.679737, 0.679737  (its [4, 4, 5])
+ A d=0.5 c=0.01 k=1: r_end from starts 0/0.45/0.98 = 0.261552, 0.261552, 0.261552  (its [4, 4, 5])
+ A d=0.5 c=0.01 k=4: r_end from starts 0/0.45/0.98 = 0.337637, 0.337637, 0.337637  (its [4, 3, 5])
+ A d=0.5 c=0.01 k=12: r_end from starts 0/0.45/0.98 = 0.357462, 0.357462, 0.357462  (its [3, 3, 4])
+ A d=0.99 c=0.001 k=1: r_end from starts 0/0.45/0.98 = 0.860511, 0.860511, 0.860511  (its [7, 6, 6])
+ A d=0.99 c=0.001 k=4: r_end from starts 0/0.45/0.98 = 0.912041, 0.912041, 0.912041  (its [6, 6, 6])
+ A d=0.99 c=0.001 k=12: r_end from starts 0/0.45/0.98 = 0.926315, 0.926315, 0.926315  (its [5, 5, 5])
+ A d=0.9 c=0.05 k=1: r_end from starts 0/0.45/0.98 = 0.532624, 0.532624, 0.532624  (its [5, 4, 6])
+ A d=0.9 c=0.05 k=4: r_end from starts 0/0.45/0.98 = 0.493640, 0.493640, 0.493640  (its [4, 3, 5])
+ A d=0.9 c=0.05 k=12: r_end from starts 0/0.45/0.98 = 0.200055, 0.200055, 0.200055  (its [3, 4, 4])
+ B d=0.9 c=0.01 k=1: r_end from starts 0/0.45/0.98 = 0.494048, 0.494048, 0.494048  (its [102, 102, 102])
+ B d=0.9 c=0.01 k=4: r_end from starts 0/0.45/0.98 = 0.579062, 0.579061, 0.579062  (its [10, 10, 11])
+ B d=0.9 c=0.01 k=12: r_end from starts 0/0.45/0.98 = 0.578919, 0.578920, 0.578919  (its [6, 6, 7])
+ B d=0.5 c=0.01 k=1: r_end from starts 0/0.45/0.98 = 0.223819, 0.223819, 0.223819  (its [8, 9, 9])
+ B d=0.5 c=0.01 k=4: r_end from starts 0/0.45/0.98 = 0.287950, 0.287950, 0.287950  (its [5, 6, 6])
+ B d=0.5 c=0.01 k=12: r_end from starts 0/0.45/0.98 = 0.309998, 0.309998, 0.309998  (its [4, 5, 5])
+ B d=0.99 c=0.001 k=1: r_end from starts 0/0.45/0.98 = 0.742685, 0.742685, 0.742685  (its [13, 12, 14])
+ B d=0.99 c=0.001 k=4: r_end from starts 0/0.45/0.98 = 0.811853, 0.811853, 0.811853  (its [15, 14, 16])
+ B d=0.99 c=0.001 k=12: r_end from starts 0/0.45/0.98 = 0.838744, 0.838744, 0.838744  (its [10, 11, 11])
+ B d=0.9 c=0.05 k=1: r_end from starts 0/0.45/0.98 = 0.421993, 0.421993, 0.421993  (its [11, 11, 12])
+ B d=0.9 c=0.05 k=4: r_end from starts 0/0.45/0.98 = 0.386217, 0.386217, 0.386217  (its [6, 7, 7])
+ B d=0.9 c=0.05 k=12: r_end from starts 0/0.45/0.98 = 0.122110, 0.122110, 0.122110  (its [4, 5, 5])
